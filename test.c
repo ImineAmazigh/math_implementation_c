@@ -28,7 +28,7 @@ int main(void) {
 
 
     /* ---------------------------------------------------
-       2. TEST: Exponentiation Functions (New!)
+       2. TEST: Exponentiation Functions
        --------------------------------------------------- */
     printf("--- 2. EXPONENTIATION FUNCTIONS ---\n");
     
