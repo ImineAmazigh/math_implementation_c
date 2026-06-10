@@ -1,8 +1,6 @@
 #include "my_math.h"
 #include <stdio.h>
 
-// Your actual logic goes inside these functions:
-
 int gcd(int a, int b) { 
     return (b == 0) ? a : gcd(b, a % b); 
 }
@@ -57,7 +55,6 @@ void display_array(const int arr[], size_t n, size_t highlight_idx) {
 }
 
 void compute_statistics(const int arr[], size_t n) {
-    // Implement your average/mean/variance calculations here
     printf("  [Stat Placeholder] Total elements tracked: %zu\n", n);
 }
 
@@ -66,12 +63,10 @@ double compute_discr(double a, double b, double c) {
 }
 
 double solve_quadratic(double a, double b, double c, double *x1, double *x2, int *num_roots) {
-    // Implement your quadratic formula solver logic here
     return 0;
 }
 
 void factorize(int n) { 
-    // Implement your prime factorization printing here
     printf("Factorization of %d placeholder", n); 
 }
 int my_pow(int base, int exp) {
