@@ -1,4 +1,4 @@
-# math_implementation_c
+Math Implementation in C
 **Simple Math Library Implementation**
 It includes 3 files: 
 1. header file **my_math.h** holding prototypes and can be reused as any custom header
